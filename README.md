@@ -3,7 +3,7 @@ Public release repository for NIPA (NeuroImaging Processing &amp; Analytics) app
 
 ## Current release
 
-[NIPA 3.0.17](https://github.com/WizardYan/NIPA/releases/tag/nipa3-v3.0.17) adds plugin-defined output names and producer/model subtitles across Guided, Expert and workflow step output panels, plus the qualified planning and Data/Analysis improvements. It passed 359 core regression tests and reproducible wheel builds. Artifact contracts and historical records remain unchanged; no new database migration is required from schema 5. Download the wheel, manifest and SHA-256 checksums from the release.
+[NIPA 3.0.18](https://github.com/WizardYan/NIPA/releases/tag/nipa3-v3.0.18) adds optional, reversible BIDS image compression with verified external originals backups, plus stable project ordering and single-click activation fixes. Automatic compression defaults to off. All 375 installed-wheel regression tests passed, and two clean builds produced identical checksums. Existing Artifact IDs and historical records are preserved; no new database migration is required from schema 5. Download the wheel, manifest and SHA-256 checksums from the release. See the release notes for maintenance requirements and verification limits.
 
 The official Plugin Store offers [pyment 0.1.1](https://github.com/WizardYan/nipa-plugins/releases/tag/pyment-v0.1.1) and [brainageR 0.1.2](https://github.com/WizardYan/nipa-plugins/releases/tag/brainager-v0.1.2) for NIPA 3.0.17+. Their 46 combined engineering regressions passed; complete real SIF builds and MRI predictions remain unverified. See each plugin README for setup and licensing.
 
