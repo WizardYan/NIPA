@@ -3,7 +3,9 @@ Public release repository for NIPA (NeuroImaging Processing &amp; Analytics) app
 
 ## Current release
 
-[NIPA 3.0.18](https://github.com/WizardYan/NIPA/releases/tag/nipa3-v3.0.18) adds optional, reversible BIDS image compression with verified external originals backups, plus stable project ordering and single-click activation fixes. Automatic compression defaults to off. All 375 installed-wheel regression tests passed, and two clean builds produced identical checksums. Existing Artifact IDs and historical records are preserved; no new database migration is required from schema 5. Download the wheel, manifest and SHA-256 checksums from the release. See the release notes for maintenance requirements and verification limits.
+[NIPA 3.0.19](https://github.com/WizardYan/NIPA/releases/tag/nipa3-v3.0.19) adds **Use together in Analysis** for exact multi-subject/session Artifact selections and portable source metadata for independent batch plugins. All 378 installed-wheel core regressions passed, with identical clean-build checksums. No new schema migration is required from schema 5; historical records are preserved.
+
+[Merge tables 0.1.0](https://github.com/WizardYan/nipa-plugins/releases/tag/merge_tables-v0.1.0) appends selected CSV Artifacts into one CSV with subject/session and row-level source provenance. It requires NIPA 3.0.19+ and needs no runtime image or license. Its 14 engineering tests and isolated GUI execution passed; see the release notes for verification limits. Upgrade NIPA, then open Plugin Store → Check for updates → Install plugin.
 
 The official Plugin Store offers [pyment 0.1.1](https://github.com/WizardYan/nipa-plugins/releases/tag/pyment-v0.1.1) and [brainageR 0.1.2](https://github.com/WizardYan/nipa-plugins/releases/tag/brainager-v0.1.2) for NIPA 3.0.17+. Their 46 combined engineering regressions passed; complete real SIF builds and MRI predictions remain unverified. See each plugin README for setup and licensing.
 
