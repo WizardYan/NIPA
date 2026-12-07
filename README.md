@@ -3,7 +3,7 @@ Public release repository for NIPA (NeuroImaging Processing &amp; Analytics) app
 
 ## Current release
 
-[NIPA 3.0.19](https://github.com/WizardYan/NIPA/releases/tag/nipa3-v3.0.19) adds **Use together in Analysis** for exact multi-subject/session Artifact selections and portable source metadata for independent batch plugins. All 378 installed-wheel core regressions passed, with identical clean-build checksums. No new schema migration is required from schema 5; historical records are preserved.
+[NIPA 3.0.20](https://github.com/WizardYan/NIPA/releases/tag/nipa3-v3.0.20) adds faster scoped planning, one **Use in Analysis** action for combined Artifact selections, and plugin-defined execution policy. All 397 installed-wheel regressions passed and two clean builds matched. Existing schema-5 data needs no migration. The separately published Merge tables 0.1.0 package retains its previous site-executor policy; the local-policy plugin update is distributed separately.
 
 [Merge tables 0.1.0](https://github.com/WizardYan/nipa-plugins/releases/tag/merge_tables-v0.1.0) appends selected CSV Artifacts into one CSV with subject/session and row-level source provenance. It requires NIPA 3.0.19+ and needs no runtime image or license. Its 14 engineering tests and isolated GUI execution passed; see the release notes for verification limits. Upgrade NIPA, then open Plugin Store → Check for updates → Install plugin.
 
